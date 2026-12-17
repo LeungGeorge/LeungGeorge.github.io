@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://liangyuanzheng.com/"/>
-  <updated>2026-12-17T06:26:13.989Z</updated>
+  <updated>2026-12-17T06:45:25.589Z</updated>
   <id>https://liangyuanzheng.com/</id>
   
   <author>
@@ -15,6 +15,36 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>AI 每日动态 · 2026-12-17（AI Coding 与具身智能）</title>
+    <link href="https://liangyuanzheng.com/AI%E6%AF%8F%E6%97%A5%E5%8A%A8%E6%80%81-2026-12-17.html"/>
+    <id>https://liangyuanzheng.com/AI%E6%AF%8F%E6%97%A5%E5%8A%A8%E6%80%81-2026-12-17.html</id>
+    <published>2026-12-17T06:42:00.000Z</published>
+    <updated>2026-12-17T06:45:25.589Z</updated>
+    
+    <summary type="html">
+    
+      
+      
+        &lt;h1 id=&quot;AI-每日动态-·-2026-12-17（星期四）&quot;&gt;&lt;a href=&quot;#AI-每日动态-·-2026-12-17（星期四）&quot; class=&quot;headerlink&quot; title=&quot;AI 每日动态 · 2026-12-17（星期四）&quot;&gt;&lt;/a&gt;AI 每日动态 · 2
+      
+    
+    </summary>
+    
+    
+      <category term="tech" scheme="https://liangyuanzheng.com/categories/tech/"/>
+    
+    
+      <category term="AI" scheme="https://liangyuanzheng.com/tags/ai/"/>
+    
+      <category term="AI-Coding" scheme="https://liangyuanzheng.com/tags/ai-coding/"/>
+    
+      <category term="具身智能" scheme="https://liangyuanzheng.com/tags/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/"/>
+    
+      <category term="每日动态" scheme="https://liangyuanzheng.com/tags/%E6%AF%8F%E6%97%A5%E5%8A%A8%E6%80%81/"/>
+    
+  </entry>
   
   <entry>
     <title>静音钱包：把&quot;小声点&quot;变成可转账的资产</title>
@@ -594,38 +624,6 @@
       <category term="Golang" scheme="https://liangyuanzheng.com/tags/golang/"/>
     
       <category term="每日一库" scheme="https://liangyuanzheng.com/tags/%E6%AF%8F%E6%97%A5%E4%B8%80%E5%BA%93/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>每日一库：retry-go-——-Go-语言轻量级重试库</title>
-    <link href="https://liangyuanzheng.com/%E6%AF%8F%E6%97%A5%E4%B8%80%E5%BA%93%EF%BC%9Aretry-go-%E2%80%94%E2%80%94-Go-%E8%AF%AD%E8%A8%80%E8%BD%BB%E9%87%8F%E7%BA%A7%E9%87%8D%E8%AF%95%E5%BA%93.html"/>
-    <id>https://liangyuanzheng.com/%E6%AF%8F%E6%97%A5%E4%B8%80%E5%BA%93%EF%BC%9Aretry-go-%E2%80%94%E2%80%94-Go-%E8%AF%AD%E8%A8%80%E8%BD%BB%E9%87%8F%E7%BA%A7%E9%87%8D%E8%AF%95%E5%BA%93.html</id>
-    <published>2025-04-19T16:00:00.000Z</published>
-    <updated>2025-04-27T08:10:29.602Z</updated>
-    
-    <summary type="html">
-    
-      
-      
-        &lt;h4 id=&quot;概述&quot;&gt;&lt;a href=&quot;#概述&quot; class=&quot;headerlink&quot; title=&quot;概述&quot;&gt;&lt;/a&gt;概述&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;retry-go&lt;/strong&gt; 是一个简单易用的 Go 语言重试库，由 Avast 开源。它提供灵活的重试策略和丰富的配
-      
-    
-    </summary>
-    
-    
-      <category term="essay" scheme="https://liangyuanzheng.com/categories/essay/"/>
-    
-    
-      <category term="blog" scheme="https://liangyuanzheng.com/tags/blog/"/>
-    
-      <category term="note" scheme="https://liangyuanzheng.com/tags/note/"/>
-    
-      <category term="Golang" scheme="https://liangyuanzheng.com/tags/golang/"/>
-    
-      <category term="每日一库" scheme="https://liangyuanzheng.com/tags/%E6%AF%8F%E6%97%A5%E4%B8%80%E5%BA%93/"/>
-    
-      <category term="工具箱" scheme="https://liangyuanzheng.com/tags/%E5%B7%A5%E5%85%B7%E7%AE%B1/"/>
     
   </entry>
   
