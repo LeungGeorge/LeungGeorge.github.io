@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://liangyuanzheng.com/"/>
-  <updated>2026-12-18T01:55:39.326Z</updated>
+  <updated>2026-12-18T02:12:52.834Z</updated>
   <id>https://liangyuanzheng.com/</id>
   
   <author>
@@ -15,6 +15,35 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>后悔险：一份只在&quot;你没做&quot;时赔付的保险</title>
+    <link href="https://liangyuanzheng.com/%E5%90%8E%E6%82%94%E9%99%A9.html"/>
+    <id>https://liangyuanzheng.com/%E5%90%8E%E6%82%94%E9%99%A9.html</id>
+    <published>2026-12-18T02:10:00.000Z</published>
+    <updated>2026-12-18T02:12:52.834Z</updated>
+    
+    <summary type="html">
+    
+      
+      
+        &lt;p&gt;&lt;img src=&quot;/assets/images/image-7e63f32f4db190af07b4628f93e84427.png&quot; alt=&quot;封面&quot;&gt;&lt;/p&gt;
+&lt;h2 id=&quot;创意&quot;&gt;&lt;a href=&quot;#创意&quot; class=&quot;headerlink&quot; title=&quot;创意
+      
+    
+    </summary>
+    
+    
+      <category term="essay" scheme="https://liangyuanzheng.com/categories/essay/"/>
+    
+    
+      <category term="blog" scheme="https://liangyuanzheng.com/tags/blog/"/>
+    
+      <category term="note" scheme="https://liangyuanzheng.com/tags/note/"/>
+    
+      <category term="创意" scheme="https://liangyuanzheng.com/tags/%E5%88%9B%E6%84%8F/"/>
+    
+  </entry>
   
   <entry>
     <title>反留存 AI：一个以&quot;被卸载&quot;为成功指标的聊天机器人</title>
@@ -586,40 +615,6 @@
       <category term="DONE" scheme="https://liangyuanzheng.com/tags/done/"/>
     
       <category term="定时任务" scheme="https://liangyuanzheng.com/tags/%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>每日一库：Google-UUID（Go语言实现）</title>
-    <link href="https://liangyuanzheng.com/%E6%AF%8F%E6%97%A5%E4%B8%80%E5%BA%93%EF%BC%9AGoogle-UUID%EF%BC%88Go%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0%EF%BC%89.html"/>
-    <id>https://liangyuanzheng.com/%E6%AF%8F%E6%97%A5%E4%B8%80%E5%BA%93%EF%BC%9AGoogle-UUID%EF%BC%88Go%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0%EF%BC%89.html</id>
-    <published>2025-04-22T16:00:00.000Z</published>
-    <updated>2025-04-27T08:10:29.602Z</updated>
-    
-    <summary type="html">
-    
-      
-      
-        &lt;p&gt;Google 的 &lt;code&gt;uuid&lt;/code&gt; 库是一个用于生成和操作 &lt;strong&gt;UUID（Universally Unique Identifier，通用唯一标识符）&lt;/strong&gt; 的 Go 语言开源库，支持 UUID 的多个版本（v1-v5）。它提供简洁
-      
-    
-    </summary>
-    
-    
-      <category term="essay" scheme="https://liangyuanzheng.com/categories/essay/"/>
-    
-    
-      <category term="blog" scheme="https://liangyuanzheng.com/tags/blog/"/>
-    
-      <category term="note" scheme="https://liangyuanzheng.com/tags/note/"/>
-    
-      <category term="Golang" scheme="https://liangyuanzheng.com/tags/golang/"/>
-    
-      <category term="每日一库" scheme="https://liangyuanzheng.com/tags/%E6%AF%8F%E6%97%A5%E4%B8%80%E5%BA%93/"/>
-    
-      <category term="DONE" scheme="https://liangyuanzheng.com/tags/done/"/>
-    
-      <category term="uuid" scheme="https://liangyuanzheng.com/tags/uuid/"/>
     
   </entry>
   
